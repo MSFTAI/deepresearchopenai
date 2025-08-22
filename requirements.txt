@@ -1,1 +1,6 @@
-# requirements.txt
+fastapi
+openai
+python-dotenv
+fpdf2
+uvicorn
+pydantic
